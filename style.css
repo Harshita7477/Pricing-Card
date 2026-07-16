@@ -1,0 +1,109 @@
+* {
+    box-sizing: border-box;
+}
+
+body{
+    margin: 0;
+    padding: 40px;
+    min-height: 100vh;
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg, #0B132B, #1C2541);
+    text-align: center;
+    color: #dee1eb;
+
+}
+
+main {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+h1{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: floralwhite;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #dee1eb;
+    display: inline-block;
+    font-size: 2.5rem;
+    letter-spacing: 1px;
+}
+
+.container{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    padding: 20px;
+    margin:20px 0 ;
+}
+
+.card{
+    width: 300px;
+  background: #ffffff;
+    color: #222;
+    padding: 30px;
+    border-radius:10px;
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.25);
+    transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .card:hover{
+      transform: translateY(-8px);
+      box-shadow: 0px 8px 20px rgba(172, 69, 69, 0.2);
+}
+
+button{
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    background: #2563eb;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+button:hover{
+     color: white;
+    transform: translateY(-2px);
+    transition: 0.5s;
+    background-color: darkblue;
+}
+.popular{
+    background: #1e293b;
+    color: white;
+    border: 3px solid #38bdf8;
+    transform: scale(1.05);
+}
+
+.badge{
+    position: absolute;
+    top: -12px;
+    right: -12px;
+
+    background: gold;
+    color: black;
+
+    padding: 6px 14px;
+    border-radius: 20px;
+
+    font-size: 0.8rem;
+    font-weight: bold;
+}
+
+@media (max-width:768px){
+
+    body{
+        padding:20px;
+    }
+
+    h1{
+        font-size:2rem;
+    }
+
+    .card{
+        width:100%;
+        max-width:350px;
+    }
+}
